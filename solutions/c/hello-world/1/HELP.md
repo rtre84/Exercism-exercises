@@ -44,18 +44,14 @@ It's possible to submit an incomplete solution which allows you to:
 If you'd like help solving the exercise, check the following pages:
 
 - The [C track's documentation](https://exercism.org/docs/tracks/c)
-- The [C track's programming category on the forum](https://forum.exercism.org/c/programming/c)
-- [Exercism's programming category on the forum](https://forum.exercism.org/c/programming/5)
+- The [C track's programming category on the forum](https://exercism.org/forum/search?q=track:c)
+- [Exercism's programming category on the forum](https://exercism.org/forum/programming)
 - The [Frequently Asked Questions](https://exercism.org/docs/using/faqs)
 
 Should those resources not suffice, you could submit your (incomplete) solution to request mentoring.
 
 Make sure you have read the [C track-specific documentation][c-track] on the Exercism site.
 This covers the basic information on setting up the development environment expected by the exercises.
-
-## Submitting Incomplete Solutions
-
-If you are struggling with a particular exercise, it is possible to submit an incomplete solution so you can see how others have completed the exercise.
 
 ## Resources
 
@@ -68,6 +64,6 @@ To get help if having trouble, you can use the following resources:
 
 [c-track]: https://exercism.org/docs/tracks/c
 [stackoverflow]: http://stackoverflow.com/questions/tagged/c
-[cppreference]: https://en.cppreference.com/w/c
+[cppreference]: https://en.cppreference.com/c
 [tutorialspoint]: https://www.tutorialspoint.com/cprogramming/
 [K&R]: https://www.amazon.com/Programming-Language-2nd-Brian-Kernighan/dp/0131103628/
